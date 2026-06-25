@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+venv/
+ENV/
+
+# Data and vector stores (large files)
+data/complaints.csv
+data/raw/*.csv
+data/raw/*.zip
+data/filtered_complaints.csv
+data/complaint_embeddings.parquet
+data/processed/
+vector_store/
+*.parquet
+*.faiss
+*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
+.env.local
+
+# IDE / debug
+.cursor/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Reports / artifacts
+*.png
+*.gif
+!docs/**/*.png
+
+# Model cache
+.cache/
+models/
